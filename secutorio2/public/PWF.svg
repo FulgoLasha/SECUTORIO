@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="92mm"
+   height="58mm"
+   viewBox="0 0 92 58"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="PWF.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.72782688"
+     inkscape:cx="397.07245"
+     inkscape:cy="153.19577"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#666666;stroke-width:0.440391"
+       id="rect1-6-7"
+       width="92"
+       height="58"
+       x="0"
+       y="0" />
+    <ellipse
+       style="fill:#1a1a1a;stroke-width:0.220467"
+       id="path1-6-8-46"
+       cx="25.968231"
+       cy="36.354454"
+       rx="4.9963288"
+       ry="5.0028296" />
+    <ellipse
+       style="fill:#1a1a1a;stroke-width:0.220467"
+       id="path1-9-5-8"
+       cx="61.738586"
+       cy="36.465691"
+       rx="4.9963288"
+       ry="5.0028296" />
+    <ellipse
+       style="fill:#1a1a1a;stroke-width:0.220467"
+       id="path1-9-5-9-8"
+       cx="-44.708435"
+       cy="13.10244"
+       transform="scale(-1,1)"
+       rx="4.9963288"
+       ry="5.0028296" />
+    <text
+       xml:space="preserve"
+       style="font-size:12.967px;font-family:'Trajan Pro';-inkscape-font-specification:'Trajan Pro';fill:#ececec;stroke-width:0.0675361"
+       x="-0.81179458"
+       y="41.2537"
+       id="text2-5-2"
+       transform="scale(0.71987623,1.3891277)"><tspan
+         sodipodi:role="line"
+         id="tspan2-9-6"
+         style="fill:#ececec;stroke-width:0.0675361"
+         x="-0.81179458"
+         y="41.2537">play with friends</tspan></text>
+  </g>
+</svg>
